@@ -1,0 +1,45 @@
+{
+  "id": "compare-mango-mixtures-by-fraction",
+  "type": "prompt",
+  "slug": "compare-mango-mixtures-by-fraction",
+  "title": "Compare two mango mixtures by fraction",
+  "description": "Use equal scoops, fraction strips and a second pair of jugs to practise comparing part-to-whole ratios in Assamese or English.",
+  "taxonomy": {
+    "category": "education",
+    "subcategory": "learning"
+  },
+  "tags": [
+    "education",
+    "fractions",
+    "ratios",
+    "assamese",
+    "numeracy"
+  ],
+  "difficulty": "beginner",
+  "featured": false,
+  "useCase": "Help a learner who picks the jug with more mango scoops remember to count the water in the denominator.",
+  "prompt": "Teach a short fraction activity in {{language}}. Each scoop has the same volume. Jug A has 5 scoops of mango pulp and 3 of water. Jug B has 7 scoops of pulp and 5 of water. Ask which mixture has the larger fraction of pulp. In Assamese, you can begin with ‘কোনটো পাত্ৰত মুঠ মিশ্ৰণৰ তুলনাত আমৰ শাহৰ অংশ বেছি?’ Wait for my prediction. If I compare only 5 and 7, ask how many scoops each jug contains altogether. If I compare 5/3 with 7/5, ask which fraction counts the part out of the whole. After my attempt, show how 15/24 and 14/24 let us compare equal-sized pieces. Then give a new pair: Jug C has 3 scoops of pulp and 2 of water; Jug D has 5 scoops of pulp and 3 of water. Ask me to show my reasoning before revealing the answer. The check is 24/40 < 25/40. Finish by asking what changes if every ingredient in one jug is doubled.",
+  "variables": [
+    {
+      "name": "language",
+      "description": "Language for the learner’s questions and feedback",
+      "example": "Assamese",
+      "placeholder": "Assamese or English",
+      "defaultValue": "Assamese",
+      "required": true
+    }
+  ],
+  "exampleInput": "Language: Assamese. I think Jug B wins because it has seven scoops of mango.",
+  "exampleOutput": "তুমি আমৰ শাহৰ পৰিমাণ তুলনা কৰিছা। এইবাৰ পানীখিনিও গণনা কৰা। প্ৰথম পাত্ৰত মুঠ কিমান চামুচ মিশ্ৰণ আছে? দ্বিতীয় পাত্ৰত কিমান?",
+  "languageInstruction": "Use the requested language for the discussion. Keep the jug labels and fractions consistent between turns.",
+  "tips": [
+    "Use two colours to draw the pulp and water in each jug.",
+    "Compare both fractions using the same denominator before looking at the answer.",
+    "Try doubling a complete recipe and explain why its fraction stays the same."
+  ],
+  "relatedPromptIds": [
+    "socratic-concept-explainer"
+  ],
+  "relatedSkillIds": [],
+  "relatedWorkflowIds": []
+}
